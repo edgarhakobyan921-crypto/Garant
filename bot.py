@@ -19,7 +19,7 @@ from aiogram.types import (
 
 logging.basicConfig(level=logging.INFO)
 
-BOT_TOKEN = os.getenv("BOT_TOKEN", "9197861540:AAEGLODrq_BAle6vvrlW_kG2SwW2lviVu4g")
+BOT_TOKEN = os.getenv("BOT_TOKEN", "9012352252:AAGTOiwq87m_DKa479C9ZDZIy2gDJqG-XDo")
 ADMIN_ID = int(os.getenv("ADMIN_ID", "8198455481"))
 CRYPTO_PAY_TOKEN = os.getenv("CRYPTO_PAY_TOKEN", "697865:AACewT6F9YONf6LP67XxISinZ6g9oWYJuQX")
 CRYPTO_PAY_API_URL = "https://pay.crypt.bot/api"
