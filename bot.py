@@ -28,8 +28,8 @@ RATE_PER_ASSET = float(os.getenv("RATE_PER_ASSET", "1.0"))
 
 COMMISSION_PERCENT = float(os.getenv("COMMISSION_PERCENT", "5.0"))
 REFERRAL_PERCENT = float(os.getenv("REFERRAL_PERCENT", "5.0"))
-REVIEWS_CHAT_URL = os.getenv("REVIEWS_CHAT_URL", "https://t.me/karrr444")
-SUPPORT_URL = os.getenv("SUPPORT_URL", "https://t.me/karrr444")
+REVIEWS_CHAT_URL = os.getenv("REVIEWS_CHAT_URL", "https://t.me/Edo_Hakobyan")
+SUPPORT_URL = os.getenv("SUPPORT_URL", "https://t.me/Edo_Hakobyan")
 START_DATE = datetime(2025, 12, 10)
 DB_PATH = "garant_pro.db"
 
